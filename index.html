@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>js 6</title>
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body>
+    <div class="text-center">
+      <div class="mockup-phone h-180">
+        <div class="mockup-phone-camera"></div>
+        <div
+          class="mockup-phone-display text-white grid place-content-center bg-neutral-900"
+        >
+          Rony Cash
+          <!-- Main Content Area Start -->
+          <div class="card bg-base-100 w-96 shadow-sm" id="loginScreen">
+            <div class="card-body">
+              <div class="card w-full max-w-sm shrink-0 shadow-2xl text-black">
+                <div class="card-body">
+                  <fieldset class="fieldset">
+                    <label class="label">number</label>
+                    <input
+                      id="number"
+                      type="text"
+                      class="input"
+                      placeholder="Your Number"
+                    />
+                    <label class="label">pin</label>
+                    <input
+                      id="pin"
+                      type="password"
+                      class="input"
+                      placeholder="4 Digit Pin"
+                    />
+                    <button class="btn btn-neutral mt-4" id="loginBtn">
+                      Login
+                    </button>
+                  </fieldset>
+                </div>
+              </div>
+
+              <div class="error hidden" id="errorAlert">
+                <div role="alert" class="alert alert-error">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-6 w-6 shrink-0 stroke-current"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"
+                    />
+                  </svg>
+                  <span>Error! Somthink Is Missing.</span>
+                </div>
+              </div>
+              <div role="alert" class="alert alert-success hidden" id="successAlert">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-6 w-6 shrink-0 stroke-current"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                  />
+                </svg>
+                <span>Your purchase has been confirmed!</span>
+              </div>
+            </div>
+          </div>
+          <!-- Main Content Area End -->
+          <!-- Main Content Area Start -->
+          <div class="card bg-base-100 w-96 shadow-sm hidden" id="wcScreen">
+            <h3 class="text-black">Available Blance: 500</h3>
+            <div class="card-bod">
+             <div class="">
+               <button class="btn btn-primary">Add Money</button>
+               <button class="btn btn-secondary">Cash Out</button>
+
+             </div>
+              <div class="card w-full max-w-sm shrink-0 shadow-2xl text-black">
+                <div class="card-body">
+                  <fieldset class="fieldset">
+                    <label class="label">Amount</label>
+                    <input
+                      id="number"
+                      type="text"
+                      class="input"
+                      placeholder="Your Amount"
+                    />
+                    <label class="label">pin</label>
+                    <input
+                      id="pin"
+                      type="password"
+                      class="input"
+                      placeholder="4 Digit Pin"
+                    />
+                    <button class="btn btn-neutral mt-4" id="addMoneBtn">
+                      Add Money
+                    </button>
+                  </fieldset>
+                </div>
+              </div>
+
+              <div class="error hidden" id="errorAlert">
+                <div role="alert" class="alert alert-error">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-6 w-6 shrink-0 stroke-current"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"
+                    />
+                  </svg>
+                  <span>Error! Somthink Is Missing.</span>
+                </div>
+              </div>
+              <div role="alert" class="alert alert-success hidden" id="successAlert">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-6 w-6 shrink-0 stroke-current"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                  />
+                </svg>
+                <span>Your purchase has been confirmed!</span>
+              </div>
+            </div>
+          </div>
+          <!-- Main Content Area End -->
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
